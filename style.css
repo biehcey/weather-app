@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f8f8f8;
+}
+.weather-div {
+    text-align: center;
+}
+
+.city-input {
+    padding: 8px;
+    width: 200px;
+    font-size: 16px;
+}
+
+.city-button {
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.temp-city {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
